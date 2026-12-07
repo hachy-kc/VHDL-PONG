@@ -1,0 +1,21 @@
+V3 11
+FL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/icon.vhd 2025/11/04.17:51:03 O.87xd
+EN work/icon 1762894589 \
+      FL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/icon.vhd \
+      PB ieee/std_logic_1164 1325952872
+AR work/icon/icon_a 1762894590 \
+      FL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/icon.vhd \
+      EN work/icon 1762894589
+FL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/ila.vhd 2025/11/04.18:00:22 O.87xd
+EN work/ila 1762894591 \
+      FL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/ila.vhd \
+      PB ieee/std_logic_1164 1325952872
+AR work/ila/ila_a 1762894592 \
+      FL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/ila.vhd \
+      EN work/ila 1762894591
+FL /home/student2/hndu/COE758/COE758/Project2/pong.vhd 2025/11/11.15:56:21 O.87xd
+EN work/pong 1762894593 FL /home/student2/hndu/COE758/COE758/Project2/pong.vhd \
+      PB ieee/std_logic_1164 1325952872 PB ieee/NUMERIC_STD 1325952877
+AR work/pong/Behavioral 1762894594 \
+      FL /home/student2/hndu/COE758/COE758/Project2/pong.vhd EN work/pong 1762894593 \
+      CP icon CP ila

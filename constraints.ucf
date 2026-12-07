@@ -1,0 +1,39 @@
+# 50 MHz input clock.
+NET "clk" LOC = "c9";
+# Synchronization signals.
+NET "H_sync" LOC = "c5";
+NET "V_sync" LOC = "d5";
+# Pixel clock for the video DAC.
+NET "PXL_clk" LOC = "a4";
+# Blue channel pins.
+NET "B_OUT<7>" LOC = "b16";
+NET "B_OUT<6>" LOC = "a16";
+NET "B_OUT<5>" LOC = "d14";
+NET "B_OUT<4>" LOC = "c14";
+NET "B_OUT<3>" LOC = "b14";
+NET "B_OUT<2>" LOC = "a14";
+NET "B_OUT<1>" LOC = "b13";
+NET "B_OUT<0>" LOC = "a13";
+# Green channel pins.
+NET "G_OUT<0>" LOC = "f9";
+NET "G_OUT<1>" LOC = "e9";
+NET "G_OUT<2>" LOC = "d11";
+NET "G_OUT<3>" LOC = "c11";
+NET "G_OUT<4>" LOC = "f11";
+NET "G_OUT<5>" LOC = "e11";
+NET "G_OUT<6>" LOC = "e12";
+NET "G_OUT<7>" LOC = "f12";
+# Red channel pins.
+NET "R_OUT<0>" LOC = "a6";
+NET "R_OUT<1>" LOC = "b6";
+NET "R_OUT<2>" LOC = "e7";
+NET "R_OUT<3>" LOC = "f7";
+NET "R_OUT<4>" LOC = "d7";
+NET "R_OUT<5>" LOC = "c7";
+NET "R_OUT<6>" LOC = "f8";
+NET "R_OUT<7>" LOC = "e8";
+# On-board switches.
+NET "Player1_UPDOWN" LOC = "N17";
+NET "READY_Player1" LOC = "H18";
+NET "READY_Player2" LOC = "L14";
+NET "Player2_UPDOWN" LOC = "L13";

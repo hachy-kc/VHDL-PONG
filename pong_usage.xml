@@ -1,0 +1,1284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<DeviceUsageSummary rev="22">
+<DesignStatistics TimeStamp="Tue Nov 11 15:57:17 2025"><group name="NetStatistics">
+<item name="NumNets_Active" rev="22">
+<attrib name="value" value="2334"/></item>
+<item name="NumNets_Gnd" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="NumNets_Vcc" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="NumNodesOfType_Active_BRAMADDR" rev="22">
+<attrib name="value" value="46"/></item>
+<item name="NumNodesOfType_Active_BRAMDUMMY" rev="22">
+<attrib name="value" value="55"/></item>
+<item name="NumNodesOfType_Active_CLKPIN" rev="22">
+<attrib name="value" value="413"/></item>
+<item name="NumNodesOfType_Active_CNTRLPIN" rev="22">
+<attrib name="value" value="404"/></item>
+<item name="NumNodesOfType_Active_DOUBLE" rev="22">
+<attrib name="value" value="5638"/></item>
+<item name="NumNodesOfType_Active_DUMMY" rev="22">
+<attrib name="value" value="5492"/></item>
+<item name="NumNodesOfType_Active_DUMMYBANK" rev="22">
+<attrib name="value" value="39"/></item>
+<item name="NumNodesOfType_Active_DUMMYESC" rev="22">
+<attrib name="value" value="5"/></item>
+<item name="NumNodesOfType_Active_GLOBAL" rev="22">
+<attrib name="value" value="148"/></item>
+<item name="NumNodesOfType_Active_HFULLHEX" rev="22">
+<attrib name="value" value="52"/></item>
+<item name="NumNodesOfType_Active_HLONG" rev="22">
+<attrib name="value" value="14"/></item>
+<item name="NumNodesOfType_Active_HUNIHEX" rev="22">
+<attrib name="value" value="244"/></item>
+<item name="NumNodesOfType_Active_INPUT" rev="22">
+<attrib name="value" value="6920"/></item>
+<item name="NumNodesOfType_Active_IOBOUTPUT" rev="22">
+<attrib name="value" value="5"/></item>
+<item name="NumNodesOfType_Active_OMUX" rev="22">
+<attrib name="value" value="1717"/></item>
+<item name="NumNodesOfType_Active_OUTPUT" rev="22">
+<attrib name="value" value="2340"/></item>
+<item name="NumNodesOfType_Active_PREBXBY" rev="22">
+<attrib name="value" value="1732"/></item>
+<item name="NumNodesOfType_Active_VFULLHEX" rev="22">
+<attrib name="value" value="284"/></item>
+<item name="NumNodesOfType_Active_VLONG" rev="22">
+<attrib name="value" value="72"/></item>
+<item name="NumNodesOfType_Active_VUNIHEX" rev="22">
+<attrib name="value" value="315"/></item>
+<item name="NumNodesOfType_Vcc_BRAMDUMMY" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="NumNodesOfType_Vcc_CNTRLPIN" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="NumNodesOfType_Vcc_DUMMY" rev="22">
+<attrib name="value" value="175"/></item>
+<item name="NumNodesOfType_Vcc_INPUT" rev="22">
+<attrib name="value" value="275"/></item>
+<item name="NumNodesOfType_Vcc_PREBXBY" rev="22">
+<attrib name="value" value="96"/></item>
+<item name="NumNodesOfType_Vcc_VCCOUT" rev="22">
+<attrib name="value" value="117"/></item>
+</group>
+<group name="SiteStatistics">
+<item name="IBUF-DIFFM" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="IOB-DIFFM" rev="22">
+<attrib name="value" value="14"/></item>
+<item name="IOB-DIFFS" rev="22">
+<attrib name="value" value="13"/></item>
+<item name="SLICEL-SLICEM" rev="22">
+<attrib name="value" value="424"/></item>
+</group>
+<group name="MiscellaneousStatistics">
+<item name="AGG_BONDED_IO" rev="21">
+<attrib name="value" value="32"/></item>
+<item name="AGG_IO" rev="21">
+<attrib name="value" value="32"/></item>
+<item name="AGG_SLICE" rev="21">
+<attrib name="value" value="1312"/></item>
+<item name="NUM_4_INPUT_LUT" rev="21">
+<attrib name="value" value="2281"/></item>
+<item name="NUM_BONDED_IBUF" rev="21">
+<attrib name="value" value="5"/></item>
+<item name="NUM_BONDED_IOB" rev="21">
+<attrib name="value" value="27"/></item>
+<item name="NUM_BSCAN" rev="21">
+<attrib name="value" value="1"/></item>
+<item name="NUM_BUFGMUX" rev="21">
+<attrib name="value" value="3"/></item>
+<item name="NUM_CARRY_SKIP" rev="21">
+<attrib name="value" value="3"/></item>
+<item name="NUM_CYMUX" rev="21">
+<attrib name="value" value="1802"/></item>
+<item name="NUM_IOB_FF" rev="21">
+<attrib name="value" value="27"/></item>
+<item name="NUM_LUT_RT" rev="21">
+<attrib name="value" value="457"/></item>
+<item name="NUM_RAMB16" rev="21">
+<attrib name="value" value="2"/></item>
+<item name="NUM_RPM" rev="21">
+<attrib name="value" value="12"/></item>
+<item name="NUM_SHIFT" rev="21">
+<attrib name="value" value="103"/></item>
+<item name="NUM_SLICEL" rev="21">
+<attrib name="value" value="1254"/></item>
+<item name="NUM_SLICEM" rev="21">
+<attrib name="value" value="58"/></item>
+<item name="NUM_SLICE_FF" rev="21">
+<attrib name="value" value="601"/></item>
+<item name="NUM_SLICE_LATCH" rev="21">
+<attrib name="value" value="1"/></item>
+<item name="NUM_XOR" rev="21">
+<attrib name="value" value="739"/></item>
+<item name="Xilinx Core chipscope_icon_v1_05_a, Xilinx CORE Generator 13.4" rev="21">
+<attrib name="value" value="1"/></item>
+<item name="Xilinx Core chipscope_ila_v1_04_a, Xilinx CORE Generator 13.4" rev="21">
+<attrib name="value" value="1"/></item>
+</group>
+</DesignStatistics>
+<DeviceUsage TimeStamp="Tue Nov 11 15:57:17 2025"><group name="SiteSummary">
+<item name="BSCAN" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
+<item name="BSCAN_BSCAN_BLACKBOX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
+<item name="BUFGMUX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
+<item name="BUFGMUX_GCLKMUX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
+<item name="BUFGMUX_GCLK_BUFFER" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
+<item name="IBUF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="5"/></item>
+<item name="IBUF_INBUF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="5"/></item>
+<item name="IBUF_PAD" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="5"/></item>
+<item name="IOB" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="27"/></item>
+<item name="IOB_OFF1" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="27"/></item>
+<item name="IOB_OUTBUF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="27"/></item>
+<item name="IOB_PAD" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="27"/></item>
+<item name="RAMB16" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="2"/></item>
+<item name="RAMB16_RAMB16" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="2"/></item>
+<item name="RAMB16_RAMB16A" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="2"/></item>
+<item name="RAMB16_RAMB16B" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="2"/></item>
+<item name="SLICEL" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="1254"/></item>
+<item name="SLICEL_C1VDD" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="211"/></item>
+<item name="SLICEL_C2VDD" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="282"/></item>
+<item name="SLICEL_CYMUXF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="916"/></item>
+<item name="SLICEL_CYMUXG" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="870"/></item>
+<item name="SLICEL_F" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="1099"/></item>
+<item name="SLICEL_F5MUX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="17"/></item>
+<item name="SLICEL_F6MUX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
+<item name="SLICEL_FFX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="237"/></item>
+<item name="SLICEL_FFY" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="312"/></item>
+<item name="SLICEL_G" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="1074"/></item>
+<item name="SLICEL_GNDF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="28"/></item>
+<item name="SLICEL_GNDG" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="24"/></item>
+<item name="SLICEL_XORF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="373"/></item>
+<item name="SLICEL_XORG" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="362"/></item>
+<item name="SLICEM" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="58"/></item>
+<item name="SLICEM_CYMUXF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="8"/></item>
+<item name="SLICEM_CYMUXG" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="8"/></item>
+<item name="SLICEM_F" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="54"/></item>
+<item name="SLICEM_F5MUX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="17"/></item>
+<item name="SLICEM_F6MUX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="6"/></item>
+<item name="SLICEM_FFX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="28"/></item>
+<item name="SLICEM_FFY" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="25"/></item>
+<item name="SLICEM_FMC15_BLACKBOX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="23"/></item>
+<item name="SLICEM_G" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="54"/></item>
+<item name="SLICEM_GMC15_BLACKBOX" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="28"/></item>
+<item name="SLICEM_GNDF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="8"/></item>
+<item name="SLICEM_GNDG" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="5"/></item>
+<item name="SLICEM_VDDG" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
+<item name="SLICEM_WSGEN" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="53"/></item>
+<item name="SLICEM_XORF" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="4"/></item>
+<item name="SLICEM_YBUSED" rev="22">
+<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
+</group>
+</DeviceUsage>
+<ReportConfigData TimeStamp="Tue Nov 11 15:57:17 2025"><group name="SLICEL_CYMUXF">
+<item name="0" rev="22">
+<attrib name="0" value="916"/><attrib name="0_INV" value="0"/></item>
+<item name="1" rev="22">
+<attrib name="1_INV" value="0"/><attrib name="1" value="916"/></item>
+</group>
+<group name="SLICEL_CYMUXG">
+<item name="0" rev="22">
+<attrib name="0" value="870"/><attrib name="0_INV" value="0"/></item>
+</group>
+<group name="IBUF_PAD">
+<item name="IOATTRBOX" rev="22">
+<attrib name="LVCMOS25" value="5"/></item>
+</group>
+<group name="SLICEM_F">
+<item name="DI" rev="22">
+<attrib name="DI" value="50"/><attrib name="DI_INV" value="0"/></item>
+<item name="F_ATTR" rev="22">
+<attrib name="SHIFT_REG" value="50"/></item>
+<item name="LUT_OR_MEM" rev="22">
+<attrib name="LUT" value="4"/><attrib name="RAM" value="50"/></item>
+</group>
+<group name="SLICEM_G">
+<item name="DI" rev="22">
+<attrib name="DI" value="53"/><attrib name="DI_INV" value="0"/></item>
+<item name="G_ATTR" rev="22">
+<attrib name="SHIFT_REG" value="53"/></item>
+<item name="LUT_OR_MEM" rev="22">
+<attrib name="LUT" value="1"/><attrib name="RAM" value="53"/></item>
+</group>
+<group name="SLICEM_F6MUX">
+<item name="S0" rev="22">
+<attrib name="S0" value="6"/><attrib name="S0_INV" value="0"/></item>
+</group>
+<group name="SLICEL">
+<item name="BX" rev="22">
+<attrib name="BX_INV" value="1"/><attrib name="BX" value="258"/></item>
+<item name="BY" rev="22">
+<attrib name="BY" value="203"/><attrib name="BY_INV" value="2"/></item>
+<item name="CE" rev="22">
+<attrib name="CE" value="80"/><attrib name="CE_INV" value="66"/></item>
+<item name="CIN" rev="22">
+<attrib name="CIN_INV" value="0"/><attrib name="CIN" value="825"/></item>
+<item name="CLK" rev="22">
+<attrib name="CLK" value="323"/><attrib name="CLK_INV" value="1"/></item>
+<item name="SR" rev="22">
+<attrib name="SR" value="119"/><attrib name="SR_INV" value="52"/></item>
+</group>
+<group name="SLICEM">
+<item name="BX" rev="22">
+<attrib name="BX_INV" value="0"/><attrib name="BX" value="46"/></item>
+<item name="BY" rev="22">
+<attrib name="BY" value="48"/><attrib name="BY_INV" value="0"/></item>
+<item name="CE" rev="22">
+<attrib name="CE" value="3"/><attrib name="CE_INV" value="0"/></item>
+<item name="CIN" rev="22">
+<attrib name="CIN_INV" value="0"/><attrib name="CIN" value="8"/></item>
+<item name="CLK" rev="22">
+<attrib name="CLK" value="58"/><attrib name="CLK_INV" value="0"/></item>
+<item name="SHIFTIN" rev="22">
+<attrib name="SHIFTIN_INV" value="0"/><attrib name="SHIFTIN" value="11"/></item>
+<item name="SR" rev="22">
+<attrib name="SR" value="57"/><attrib name="SR_INV" value="0"/></item>
+</group>
+<group name="SLICEL_F6MUX">
+<item name="S0" rev="22">
+<attrib name="S0" value="3"/><attrib name="S0_INV" value="0"/></item>
+</group>
+<group name="RAMB16">
+<item name="CLKA" rev="22">
+<attrib name="CLKA_INV" value="0"/><attrib name="CLKA" value="2"/></item>
+<item name="CLKB" rev="22">
+<attrib name="CLKB_INV" value="0"/><attrib name="CLKB" value="2"/></item>
+<item name="ENA" rev="22">
+<attrib name="ENA_INV" value="0"/><attrib name="ENA" value="2"/></item>
+<item name="ENB" rev="22">
+<attrib name="ENB_INV" value="0"/><attrib name="ENB" value="2"/></item>
+<item name="SSRA" rev="22">
+<attrib name="SSRA_INV" value="0"/><attrib name="SSRA" value="2"/></item>
+<item name="SSRB" rev="22">
+<attrib name="SSRB_INV" value="0"/><attrib name="SSRB" value="2"/></item>
+<item name="WEA" rev="22">
+<attrib name="WEA" value="2"/><attrib name="WEA_INV" value="0"/></item>
+<item name="WEB" rev="22">
+<attrib name="WEB" value="2"/><attrib name="WEB_INV" value="0"/></item>
+</group>
+<group name="IOB_OFF1">
+<item name="CE" rev="22">
+<attrib name="CE" value="0"/><attrib name="CE_INV" value="1"/></item>
+<item name="CK" rev="22">
+<attrib name="CK" value="27"/><attrib name="CK_INV" value="0"/></item>
+<item name="D" rev="22">
+<attrib name="D" value="27"/><attrib name="D_INV" value="0"/></item>
+<item name="LATCH_OR_FF" rev="22">
+<attrib name="FF" value="27"/></item>
+<item name="OFF1_INIT_ATTR" rev="22">
+<attrib name="INIT0" value="27"/></item>
+<item name="OFF1_SR_ATTR" rev="22">
+<attrib name="SRLOW" value="26"/></item>
+<item name="OFFATTRBOX" rev="22">
+<attrib name="SYNC" value="26"/></item>
+<item name="REV" rev="22">
+<attrib name="REV_INV" value="0"/><attrib name="REV" value="24"/></item>
+<item name="SR" rev="22">
+<attrib name="SR" value="26"/><attrib name="SR_INV" value="0"/></item>
+</group>
+<group name="IOB_OUTBUF">
+<item name="IN" rev="22">
+<attrib name="IN_INV" value="0"/><attrib name="IN" value="27"/></item>
+</group>
+<group name="RAMB16_RAMB16A">
+<item name="CLKA" rev="22">
+<attrib name="CLKA_INV" value="0"/><attrib name="CLKA" value="2"/></item>
+<item name="ENA" rev="22">
+<attrib name="ENA_INV" value="0"/><attrib name="ENA" value="2"/></item>
+<item name="PORTA_ATTR" rev="22">
+<attrib name="16384X1" value="2"/></item>
+<item name="SSRA" rev="22">
+<attrib name="SSRA_INV" value="0"/><attrib name="SSRA" value="2"/></item>
+<item name="WEA" rev="22">
+<attrib name="WEA" value="2"/><attrib name="WEA_INV" value="0"/></item>
+<item name="WRITEMODEA" rev="22">
+<attrib name="WRITE_FIRST" value="2"/></item>
+</group>
+<group name="RAMB16_RAMB16B">
+<item name="CLKB" rev="22">
+<attrib name="CLKB_INV" value="0"/><attrib name="CLKB" value="2"/></item>
+<item name="ENB" rev="22">
+<attrib name="ENB_INV" value="0"/><attrib name="ENB" value="2"/></item>
+<item name="PORTB_ATTR" rev="22">
+<attrib name="512X36" value="2"/></item>
+<item name="SSRB" rev="22">
+<attrib name="SSRB_INV" value="0"/><attrib name="SSRB" value="2"/></item>
+<item name="WEB" rev="22">
+<attrib name="WEB" value="2"/><attrib name="WEB_INV" value="0"/></item>
+<item name="WRITEMODEB" rev="22">
+<attrib name="WRITE_FIRST" value="2"/></item>
+</group>
+<group name="SLICEM_F5MUX">
+<item name="S0" rev="22">
+<attrib name="S0" value="17"/><attrib name="S0_INV" value="0"/></item>
+</group>
+<group name="SLICEL_FFX">
+<item name="CE" rev="22">
+<attrib name="CE" value="69"/><attrib name="CE_INV" value="64"/></item>
+<item name="CK" rev="22">
+<attrib name="CK" value="237"/><attrib name="CK_INV" value="0"/></item>
+<item name="D" rev="22">
+<attrib name="D" value="236"/><attrib name="D_INV" value="1"/></item>
+<item name="FFX_INIT_ATTR" rev="22">
+<attrib name="INIT0" value="209"/><attrib name="INIT1" value="28"/></item>
+<item name="FFX_SR_ATTR" rev="22">
+<attrib name="SRLOW" value="225"/><attrib name="SRHIGH" value="12"/></item>
+<item name="LATCH_OR_FF" rev="22">
+<attrib name="FF" value="237"/></item>
+<item name="REV" rev="22">
+<attrib name="REV_INV" value="0"/><attrib name="REV" value="5"/></item>
+<item name="SR" rev="22">
+<attrib name="SR" value="83"/><attrib name="SR_INV" value="49"/></item>
+<item name="SYNC_ATTR" rev="22">
+<attrib name="ASYNC" value="122"/><attrib name="SYNC" value="115"/></item>
+</group>
+<group name="SLICEL_XORF">
+<item name="1" rev="22">
+<attrib name="1_INV" value="0"/><attrib name="1" value="373"/></item>
+</group>
+<group name="SLICEL_FFY">
+<item name="CE" rev="22">
+<attrib name="CE" value="77"/><attrib name="CE_INV" value="65"/></item>
+<item name="CK" rev="22">
+<attrib name="CK" value="311"/><attrib name="CK_INV" value="1"/></item>
+<item name="D" rev="22">
+<attrib name="D" value="310"/><attrib name="D_INV" value="2"/></item>
+<item name="FFY_INIT_ATTR" rev="22">
+<attrib name="INIT0" value="246"/><attrib name="INIT1" value="66"/></item>
+<item name="FFY_SR_ATTR" rev="22">
+<attrib name="SRLOW" value="297"/><attrib name="SRHIGH" value="15"/></item>
+<item name="LATCH_OR_FF" rev="22">
+<attrib name="FF" value="311"/><attrib name="LATCH" value="1"/></item>
+<item name="REV" rev="22">
+<attrib name="REV_INV" value="0"/><attrib name="REV" value="2"/></item>
+<item name="SR" rev="22">
+<attrib name="SR" value="111"/><attrib name="SR_INV" value="51"/></item>
+<item name="SYNC_ATTR" rev="22">
+<attrib name="ASYNC" value="177"/><attrib name="SYNC" value="135"/></item>
+</group>
+<group name="BUFGMUX_GCLKMUX">
+<item name="DISABLE_ATTR" rev="22">
+<attrib name="LOW" value="3"/></item>
+<item name="S" rev="22">
+<attrib name="S_INV" value="3"/><attrib name="S" value="0"/></item>
+</group>
+<group name="SLICEL_F5MUX">
+<item name="S0" rev="22">
+<attrib name="S0" value="17"/><attrib name="S0_INV" value="0"/></item>
+</group>
+<group name="SLICEM_XORF">
+<item name="1" rev="22">
+<attrib name="1_INV" value="0"/><attrib name="1" value="4"/></item>
+</group>
+<group name="SLICEM_WSGEN">
+<item name="CK" rev="22">
+<attrib name="CK" value="53"/><attrib name="CK_INV" value="0"/></item>
+<item name="SYNC_ATTR" rev="22">
+<attrib name="ASYNC" value="24"/></item>
+<item name="WE" rev="22">
+<attrib name="WE_INV" value="0"/><attrib name="WE" value="53"/></item>
+</group>
+<group name="SLICEM_FFX">
+<item name="CE" rev="22">
+<attrib name="CE" value="3"/><attrib name="CE_INV" value="0"/></item>
+<item name="CK" rev="22">
+<attrib name="CK" value="28"/><attrib name="CK_INV" value="0"/></item>
+<item name="D" rev="22">
+<attrib name="D" value="28"/><attrib name="D_INV" value="0"/></item>
+<item name="FFX_INIT_ATTR" rev="22">
+<attrib name="INIT0" value="27"/><attrib name="INIT1" value="1"/></item>
+<item name="FFX_SR_ATTR" rev="22">
+<attrib name="SRLOW" value="27"/><attrib name="SRHIGH" value="1"/></item>
+<item name="LATCH_OR_FF" rev="22">
+<attrib name="FF" value="28"/></item>
+<item name="SR" rev="22">
+<attrib name="SR" value="4"/><attrib name="SR_INV" value="0"/></item>
+<item name="SYNC_ATTR" rev="22">
+<attrib name="ASYNC" value="24"/><attrib name="SYNC" value="4"/></item>
+</group>
+<group name="SLICEM_FFY">
+<item name="CK" rev="22">
+<attrib name="CK" value="25"/><attrib name="CK_INV" value="0"/></item>
+<item name="D" rev="22">
+<attrib name="D" value="25"/><attrib name="D_INV" value="0"/></item>
+<item name="FFY_INIT_ATTR" rev="22">
+<attrib name="INIT0" value="25"/></item>
+<item name="FFY_SR_ATTR" rev="22">
+<attrib name="SRLOW" value="25"/></item>
+<item name="LATCH_OR_FF" rev="22">
+<attrib name="FF" value="25"/></item>
+<item name="SYNC_ATTR" rev="22">
+<attrib name="ASYNC" value="24"/><attrib name="SYNC" value="1"/></item>
+</group>
+<group name="IOB_PAD">
+<item name="DRIVEATTRBOX" rev="22">
+<attrib name="12" value="27"/></item>
+<item name="IOATTRBOX" rev="22">
+<attrib name="LVCMOS25" value="27"/></item>
+<item name="SLEW" rev="22">
+<attrib name="SLOW" value="27"/></item>
+</group>
+<group name="SLICEM_CYMUXF">
+<item name="0" rev="22">
+<attrib name="0" value="8"/><attrib name="0_INV" value="0"/></item>
+<item name="1" rev="22">
+<attrib name="1_INV" value="0"/><attrib name="1" value="8"/></item>
+</group>
+<group name="SLICEM_CYMUXG">
+<item name="0" rev="22">
+<attrib name="0" value="5"/><attrib name="0_INV" value="0"/></item>
+</group>
+<group name="IOB">
+<item name="O1" rev="22">
+<attrib name="O1_INV" value="0"/><attrib name="O1" value="27"/></item>
+<item name="OCE" rev="22">
+<attrib name="OCE" value="0"/><attrib name="OCE_INV" value="1"/></item>
+<item name="OTCLK1" rev="22">
+<attrib name="OTCLK1_INV" value="0"/><attrib name="OTCLK1" value="27"/></item>
+<item name="REV" rev="22">
+<attrib name="REV_INV" value="0"/><attrib name="REV" value="24"/></item>
+<item name="SR" rev="22">
+<attrib name="SR" value="26"/><attrib name="SR_INV" value="0"/></item>
+</group>
+<group name="BUFGMUX">
+<item name="S" rev="22">
+<attrib name="S_INV" value="3"/><attrib name="S" value="0"/></item>
+</group>
+</ReportConfigData>
+<ReportPinData TimeStamp="Tue Nov 11 15:57:17 2025"><group name="SLICEL_CYMUXF">
+<item name="0" rev="22">
+<attrib name="value" value="916"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="916"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="916"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="916"/></item>
+</group>
+<group name="SLICEL_CYMUXG">
+<item name="0" rev="22">
+<attrib name="value" value="870"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="870"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="870"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="870"/></item>
+</group>
+<group name="SLICEM_FMC15_BLACKBOX">
+<item name="MC15" rev="22">
+<attrib name="value" value="23"/></item>
+<item name="WS2" rev="22">
+<attrib name="value" value="23"/></item>
+</group>
+<group name="IBUF_PAD">
+<item name="PAD" rev="22">
+<attrib name="value" value="5"/></item>
+</group>
+<group name="IBUF_INBUF">
+<item name="IN" rev="22">
+<attrib name="value" value="5"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="5"/></item>
+</group>
+<group name="SLICEM_F">
+<item name="A1" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="A2" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="A3" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="A4" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="54"/></item>
+<item name="DI" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="WS" rev="22">
+<attrib name="value" value="50"/></item>
+</group>
+<group name="SLICEM_G">
+<item name="A1" rev="22">
+<attrib name="value" value="54"/></item>
+<item name="A2" rev="22">
+<attrib name="value" value="54"/></item>
+<item name="A3" rev="22">
+<attrib name="value" value="54"/></item>
+<item name="A4" rev="22">
+<attrib name="value" value="53"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="51"/></item>
+<item name="DI" rev="22">
+<attrib name="value" value="53"/></item>
+<item name="WS" rev="22">
+<attrib name="value" value="53"/></item>
+</group>
+<group name="BUFGMUX_GCLK_BUFFER">
+<item name="IN" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="3"/></item>
+</group>
+<group name="SLICEM_F6MUX">
+<item name="0" rev="22">
+<attrib name="value" value="6"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="6"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="6"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="6"/></item>
+</group>
+<group name="SLICEL">
+<item name="BX" rev="22">
+<attrib name="value" value="259"/></item>
+<item name="BY" rev="22">
+<attrib name="value" value="205"/></item>
+<item name="CE" rev="22">
+<attrib name="value" value="146"/></item>
+<item name="CIN" rev="22">
+<attrib name="value" value="825"/></item>
+<item name="CLK" rev="22">
+<attrib name="value" value="324"/></item>
+<item name="COUT" rev="22">
+<attrib name="value" value="870"/></item>
+<item name="F1" rev="22">
+<attrib name="value" value="1097"/></item>
+<item name="F2" rev="22">
+<attrib name="value" value="926"/></item>
+<item name="F3" rev="22">
+<attrib name="value" value="354"/></item>
+<item name="F4" rev="22">
+<attrib name="value" value="290"/></item>
+<item name="F5" rev="22">
+<attrib name="value" value="6"/></item>
+<item name="FXINA" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="FXINB" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="G1" rev="22">
+<attrib name="value" value="1073"/></item>
+<item name="G2" rev="22">
+<attrib name="value" value="878"/></item>
+<item name="G3" rev="22">
+<attrib name="value" value="351"/></item>
+<item name="G4" rev="22">
+<attrib name="value" value="306"/></item>
+<item name="SR" rev="22">
+<attrib name="value" value="171"/></item>
+<item name="X" rev="22">
+<attrib name="value" value="363"/></item>
+<item name="XB" rev="22">
+<attrib name="value" value="29"/></item>
+<item name="XQ" rev="22">
+<attrib name="value" value="237"/></item>
+<item name="Y" rev="22">
+<attrib name="value" value="355"/></item>
+<item name="YQ" rev="22">
+<attrib name="value" value="312"/></item>
+</group>
+<group name="SLICEM">
+<item name="BX" rev="22">
+<attrib name="value" value="46"/></item>
+<item name="BY" rev="22">
+<attrib name="value" value="48"/></item>
+<item name="CE" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="CIN" rev="22">
+<attrib name="value" value="8"/></item>
+<item name="CLK" rev="22">
+<attrib name="value" value="58"/></item>
+<item name="COUT" rev="22">
+<attrib name="value" value="8"/></item>
+<item name="F1" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="F2" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="F3" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="F4" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="F5" rev="22">
+<attrib name="value" value="12"/></item>
+<item name="FXINA" rev="22">
+<attrib name="value" value="6"/></item>
+<item name="FXINB" rev="22">
+<attrib name="value" value="6"/></item>
+<item name="G1" rev="22">
+<attrib name="value" value="54"/></item>
+<item name="G2" rev="22">
+<attrib name="value" value="54"/></item>
+<item name="G3" rev="22">
+<attrib name="value" value="54"/></item>
+<item name="G4" rev="22">
+<attrib name="value" value="53"/></item>
+<item name="SHIFTIN" rev="22">
+<attrib name="value" value="11"/></item>
+<item name="SHIFTOUT" rev="22">
+<attrib name="value" value="11"/></item>
+<item name="SR" rev="22">
+<attrib name="value" value="57"/></item>
+<item name="X" rev="22">
+<attrib name="value" value="6"/></item>
+<item name="XB" rev="22">
+<attrib name="value" value="12"/></item>
+<item name="XQ" rev="22">
+<attrib name="value" value="28"/></item>
+<item name="Y" rev="22">
+<attrib name="value" value="10"/></item>
+<item name="YB" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="YQ" rev="22">
+<attrib name="value" value="25"/></item>
+</group>
+<group name="SLICEL_F6MUX">
+<item name="0" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="3"/></item>
+</group>
+<group name="RAMB16">
+<item name="ADDRA0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA1" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA10" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA11" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA12" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA13" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA2" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA3" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA4" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA5" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA6" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA7" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA8" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA9" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB10" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB11" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB12" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB13" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB5" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB6" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB7" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB8" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB9" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="CLKA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="CLKB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIA0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB1" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB10" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB11" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB12" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB13" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB14" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB15" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB16" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB17" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB18" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB19" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB2" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB20" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB21" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB22" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB23" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB24" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB25" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB26" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB27" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB28" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB29" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB3" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB30" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB31" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB4" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB5" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB6" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB7" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB8" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB9" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB1" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB2" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB3" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DOA0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ENA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ENB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="SSRA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="SSRB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="WEA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="WEB" rev="22">
+<attrib name="value" value="2"/></item>
+</group>
+<group name="SLICEM_GNDF">
+<item name="0" rev="22">
+<attrib name="value" value="8"/></item>
+</group>
+<group name="SLICEM_GNDG">
+<item name="0" rev="22">
+<attrib name="value" value="5"/></item>
+</group>
+<group name="IOB_OFF1">
+<item name="CE" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="CK" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="Q" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="REV" rev="22">
+<attrib name="value" value="24"/></item>
+<item name="SR" rev="22">
+<attrib name="value" value="26"/></item>
+</group>
+<group name="IOB_OUTBUF">
+<item name="IN" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="27"/></item>
+</group>
+<group name="BSCAN">
+<item name="DRCK1" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="SEL1" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="SHIFT" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="TDI" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="TDO1" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="TDO2" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="UPDATE" rev="22">
+<attrib name="value" value="1"/></item>
+</group>
+<group name="RAMB16_RAMB16A">
+<item name="ADDRA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA1" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA10" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA11" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA12" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA13" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA2" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA3" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA4" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA5" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA6" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA7" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA8" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRA9" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="CLKA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIA0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DOA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DOA0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ENA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="SSRA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="WEA" rev="22">
+<attrib name="value" value="2"/></item>
+</group>
+<group name="RAMB16_RAMB16B">
+<item name="ADDRB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB10" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB11" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB12" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB13" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB5" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB6" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB7" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB8" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB9" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="CLKB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB1" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB10" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB11" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB12" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB13" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB14" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB15" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB16" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB17" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB18" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB19" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB2" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB20" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB21" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB22" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB23" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB24" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB25" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB26" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB27" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB28" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB29" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB3" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB30" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB31" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB4" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB5" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB6" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB7" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB8" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB9" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB0" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB1" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB2" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIPB3" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DOB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ENB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="SSRB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="WEB" rev="22">
+<attrib name="value" value="2"/></item>
+</group>
+<group name="IBUF">
+<item name="I" rev="22">
+<attrib name="value" value="5"/></item>
+<item name="PAD" rev="22">
+<attrib name="value" value="5"/></item>
+</group>
+<group name="SLICEM_F5MUX">
+<item name="F" rev="22">
+<attrib name="value" value="17"/></item>
+<item name="G" rev="22">
+<attrib name="value" value="17"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="17"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="17"/></item>
+</group>
+<group name="SLICEL_C2VDD">
+<item name="1" rev="22">
+<attrib name="value" value="282"/></item>
+</group>
+<group name="SLICEL_XORF">
+<item name="0" rev="22">
+<attrib name="value" value="373"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="373"/></item>
+<item name="O" rev="22">
+<attrib name="value" value="373"/></item>
+</group>
+<group name="SLICEL_FFX">
+<item name="CE" rev="22">
+<attrib name="value" value="133"/></item>
+<item name="CK" rev="22">
+<attrib name="value" value="237"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="237"/></item>
+<item name="Q" rev="22">
+<attrib name="value" value="237"/></item>
+<item name="REV" rev="22">
+<attrib name="value" value="5"/></item>
+<item name="SR" rev="22">
+<attrib name="value" value="132"/></item>
+</group>
+<group name="SLICEL_FFY">
+<item name="CE" rev="22">
+<attrib name="value" value="142"/></item>
+<item name="CK" rev="22">
+<attrib name="value" value="312"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="312"/></item>
+<item name="Q" rev="22">
+<attrib name="value" value="312"/></item>
+<item name="REV" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="SR" rev="22">
+<attrib name="value" value="162"/></item>
+</group>
+<group name="SLICEL_XORG">
+<item name="0" rev="22">
+<attrib name="value" value="362"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="362"/></item>
+<item name="O" rev="22">
+<attrib name="value" value="362"/></item>
+</group>
+<group name="BUFGMUX_GCLKMUX">
+<item name="I0" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="S" rev="22">
+<attrib name="value" value="3"/></item>
+</group>
+<group name="SLICEL_F5MUX">
+<item name="F" rev="22">
+<attrib name="value" value="17"/></item>
+<item name="G" rev="22">
+<attrib name="value" value="17"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="17"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="17"/></item>
+</group>
+<group name="BSCAN_BSCAN_BLACKBOX">
+<item name="DRCK1" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="SEL1" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="SHIFT" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="TDI" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="TDO1" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="TDO2" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="UPDATE" rev="22">
+<attrib name="value" value="1"/></item>
+</group>
+<group name="SLICEM_VDDG">
+<item name="1" rev="22">
+<attrib name="value" value="3"/></item>
+</group>
+<group name="SLICEM_GMC15_BLACKBOX">
+<item name="MC15" rev="22">
+<attrib name="value" value="28"/></item>
+<item name="WS2" rev="22">
+<attrib name="value" value="28"/></item>
+</group>
+<group name="SLICEM_XORF">
+<item name="0" rev="22">
+<attrib name="value" value="4"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="4"/></item>
+<item name="O" rev="22">
+<attrib name="value" value="4"/></item>
+</group>
+<group name="SLICEM_WSGEN">
+<item name="CK" rev="22">
+<attrib name="value" value="53"/></item>
+<item name="WE" rev="22">
+<attrib name="value" value="53"/></item>
+<item name="WSF" rev="22">
+<attrib name="value" value="50"/></item>
+<item name="WSG" rev="22">
+<attrib name="value" value="53"/></item>
+</group>
+<group name="SLICEM_FFX">
+<item name="CE" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="CK" rev="22">
+<attrib name="value" value="28"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="28"/></item>
+<item name="Q" rev="22">
+<attrib name="value" value="28"/></item>
+<item name="SR" rev="22">
+<attrib name="value" value="4"/></item>
+</group>
+<group name="SLICEM_FFY">
+<item name="CK" rev="22">
+<attrib name="value" value="25"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="25"/></item>
+<item name="Q" rev="22">
+<attrib name="value" value="25"/></item>
+</group>
+<group name="IOB_PAD">
+<item name="PAD" rev="22">
+<attrib name="value" value="27"/></item>
+</group>
+<group name="SLICEM_CYMUXF">
+<item name="0" rev="22">
+<attrib name="value" value="8"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="8"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="8"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="8"/></item>
+</group>
+<group name="SLICEM_CYMUXG">
+<item name="0" rev="22">
+<attrib name="value" value="5"/></item>
+<item name="1" rev="22">
+<attrib name="value" value="8"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="8"/></item>
+<item name="S0" rev="22">
+<attrib name="value" value="8"/></item>
+</group>
+<group name="IOB">
+<item name="O1" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="OCE" rev="22">
+<attrib name="value" value="1"/></item>
+<item name="OTCLK1" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="PAD" rev="22">
+<attrib name="value" value="27"/></item>
+<item name="REV" rev="22">
+<attrib name="value" value="24"/></item>
+<item name="SR" rev="22">
+<attrib name="value" value="26"/></item>
+</group>
+<group name="SLICEL_C1VDD">
+<item name="1" rev="22">
+<attrib name="value" value="211"/></item>
+</group>
+<group name="BUFGMUX">
+<item name="I0" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="O" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="S" rev="22">
+<attrib name="value" value="3"/></item>
+</group>
+<group name="SLICEM_YBUSED">
+<item name="0" rev="22">
+<attrib name="value" value="3"/></item>
+<item name="OUT" rev="22">
+<attrib name="value" value="3"/></item>
+</group>
+<group name="SLICEL_F">
+<item name="A1" rev="22">
+<attrib name="value" value="774"/></item>
+<item name="A2" rev="22">
+<attrib name="value" value="926"/></item>
+<item name="A3" rev="22">
+<attrib name="value" value="354"/></item>
+<item name="A4" rev="22">
+<attrib name="value" value="290"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="1099"/></item>
+</group>
+<group name="SLICEL_G">
+<item name="A1" rev="22">
+<attrib name="value" value="842"/></item>
+<item name="A2" rev="22">
+<attrib name="value" value="878"/></item>
+<item name="A3" rev="22">
+<attrib name="value" value="351"/></item>
+<item name="A4" rev="22">
+<attrib name="value" value="306"/></item>
+<item name="D" rev="22">
+<attrib name="value" value="1074"/></item>
+</group>
+<group name="RAMB16_RAMB16">
+<item name="ADDRA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="ADDRB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DIB" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DOA" rev="22">
+<attrib name="value" value="2"/></item>
+<item name="DOB" rev="22">
+<attrib name="value" value="2"/></item>
+</group>
+<group name="SLICEL_GNDF">
+<item name="0" rev="22">
+<attrib name="value" value="28"/></item>
+</group>
+<group name="SLICEL_GNDG">
+<item name="0" rev="22">
+<attrib name="value" value="24"/></item>
+</group>
+</ReportPinData>
+<CmdHistory>
+</CmdHistory>
+</DeviceUsageSummary>

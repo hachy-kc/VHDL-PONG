@@ -1,0 +1,6 @@
+AR ila ila_a /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/ila.vhd sub00/vhpl05 1762894592
+AR icon icon_a /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/icon.vhd sub00/vhpl03 1762894590
+EN icon NULL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/icon.vhd sub00/vhpl02 1762894589
+EN pong NULL /home/student2/hndu/COE758/COE758/Project2/pong.vhd sub00/vhpl00 1762894593
+AR pong behavioral /home/student2/hndu/COE758/COE758/Project2/pong.vhd sub00/vhpl01 1762894594
+EN ila NULL /home/student2/hndu/COE758/COE758/Project2/ipcore_dir/ila.vhd sub00/vhpl04 1762894591
